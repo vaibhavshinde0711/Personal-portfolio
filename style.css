@@ -1,0 +1,110 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-color:#e5e5e5;
+    --text-color:#3d3d3d;
+    --theme-btn-bg:#fff;
+    --primary-color:#fbd144;
+    font-size: 16px;
+    --common-padding : 0 12vw;
+}
+
+:root.dark {
+    --bg-color:#0c151d;
+    --text-color:#f1f2f4;
+    --theme-btn-bg:#171f26;
+}
+
+body{
+    background-color:var(--bg-color);
+    color: var(--text-color);
+    font-family: sans-serif;
+    transition: color 0.2s ease-in-out;
+}
+
+main {
+    height: 100vh;
+}
+
+.theme {
+    text-align: center;
+    font-size: 1.5rem;
+    padding: 1rem 0;
+}
+
+.self-intro {
+    display: flex;
+    padding: var(--common-padding);
+    padding-top: 4vh;
+    padding-bottom: 4vh;
+    justify-content: space-between;
+}
+
+.self-intro .img-container {
+    width: 25rem;
+    height: 25rem;
+    border: 4px solid var(--primary-color);
+    padding: 0.2rem;
+    border-radius: 50%;
+}
+
+.self-intro .img-container img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-position: top;
+}
+
+.self-intro .personal-info {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    justify-content: center;
+}
+
+.personal-info p:first-child {
+    font-size: 4rem;
+   /* font-weight: 700;*/
+}
+
+.personal-info p:nth-child(2) {
+    font-size: 1.5rem;
+   /* font-weight: 700;*/
+}
+
+.personal-info ul {
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+}
+
+.personal-info ul li a {
+        color: var(--text-color);
+        font-size: 2rem;
+}
+
+.contact {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:2rem;
+    padding: 1rem o;
+}
+
+.contact a{
+    padding: 1rem 2rem;
+    background-color:var(--theme-btn-bg);
+    border-radius: 0.5rem;
+    color: var(--text-color);
+    text-decoration: none;
+}
+
+.contact a:first-child {
+    background-color: var(--primary-color);
+}
+
